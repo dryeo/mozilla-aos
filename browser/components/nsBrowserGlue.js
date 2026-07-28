@@ -1006,7 +1006,7 @@ BrowserGlue.prototype = {
       return;
 
     Cu.import("resource://gre/modules/ResetProfile.jsm");
-    if (!ResetProfile.resetSupported())
+    if (ResetProfile.resetSupported())
       return;
 
     let productName = gBrandBundle.GetStringFromName("brandShortName");
